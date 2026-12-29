@@ -17,6 +17,21 @@ Final-year Computer Science & Engineering student at MIT ADT University (Class o
 | [SENTINEL AI](https://github.com/shoryamittal/SENTINEL-AI--Station-Emergency-Network-for-Transit-Intelligence-Notification-and-Early-warning-Log) | Team X Factor prototype for transit crowd monitoring; camera pipeline and validation contributions. Historical replay and offline continuity tests; not certified for railway operation. |
 | [Mentor Council](https://github.com/shoryamittal/Mentor) | Source-linked learning workspace with 24 editorial perspectives, a shared model, local guide routing and explicit fallback states. |
  
+## Technical implementation map
+
+| Discipline | Patterns demonstrated by the project code |
+| --- | --- |
+| AI evaluation | Group-disjoint splits, TF-IDF classification, calibration-only threshold selection, selective prediction, confusion matrices and failure-mode slices (GroundCheck). |
+| Robust software | Offline outbox, idempotent request receipts, local persistence, retry and auth failure handling (Relay). |
+| Applied optimization | Feasible-set constraints, candidate enumeration, baseline and counterfactual water/cost comparisons (ChangeLoop). |
+| Edge vision | YOLO/OpenCV spatial-zone processing, fail-closed missing-camera state and incident replay (team SENTINEL). |
+| Data architecture | Schema contracts, SQL aggregation, weighted ROI, fact/dimension joins, daily date tables and DAX (CPIP). |
+| Generative AI | Source-conditioned prompts, model readiness, explicit validation and labelled fallback (Mentor). |
+| Product/state systems | IndexedDB, deterministic export and rules, virtual-credit state transition testing (PitchViva, AEGIS, PRISM). |
+| Verification | Synthetic fixtures, error-path and regression tests, CI, browser smoke and testable artifacts. |
+
+[Explore the full technical map](https://shorya-mittal-portfolio.onrender.com/#technical) when the portfolio update is published.
+
 ## Tools and interests
 
 Python · TypeScript · React Native · FastAPI · SQL · SQLite / PostgreSQL · PyTorch · OpenCV · scikit-learn · Power BI · Git

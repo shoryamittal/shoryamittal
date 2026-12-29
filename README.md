@@ -17,6 +17,13 @@ Final-year Computer Science & Engineering student at MIT ADT University (Class o
 | [SENTINEL AI](https://github.com/shoryamittal/SENTINEL-AI--Station-Emergency-Network-for-Transit-Intelligence-Notification-and-Early-warning-Log) | Team X Factor prototype for transit crowd monitoring; camera pipeline and validation contributions. Historical replay and offline continuity tests; not certified for railway operation. |
 | [Mentor Council](https://github.com/shoryamittal/Mentor) | Source-linked learning workspace with 24 editorial perspectives, a shared model, local guide routing and explicit fallback states. |
  
+## Reviewer paths
+
+- **AI/ML and research:** GroundCheck Lab, SENTINEL, Mentor Council — evaluation methodology, evidence validity, model fallback and failure-aware vision.
+- **Software engineering / technical internships:** Relay, PitchViva, PRISM — reliable submission flows, local-first state, API contracts and deterministic tests.
+- **Product, venture and data roles:** ChangeLoop, CPIP, real-estate workflow prototype — constraint-driven decisions, scenario analysis and economics.
+- **Sustainability / applied research fellowships:** ChangeLoop, AgriNex and SENTINEL — practical problems, explicit limits, reproducible model/demo evidence and team contributions.
+
 ## Technical implementation map
 
 | Discipline | Patterns demonstrated by the project code |

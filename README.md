@@ -1,22 +1,26 @@
 # Hi, I’m Shorya Mittal
 
-I build open-source analytics tools in Python and JavaScript. I like making it easy to check the numbers behind a dashboard.
+**AI & Edge Computing · Applied research · Product engineering**
 
-[Portfolio](https://shorya-mittal-portfolio.onrender.com/) · [CinePulse case study](https://shorya-mittal-portfolio.onrender.com/#analytics) · [CPIP releases](https://github.com/shoryamittal/Content-Portfolio-Intelligence-Platform_CPIP_/releases)
+Final-year Computer Science & Engineering student at MIT ADT University (Class of 2027). Exploring AI reliability, resource-efficient systems and software that remains useful when data or connectivity is unreliable.
 
-## Featured project · [CPIP](https://github.com/shoryamittal/Content-Portfolio-Intelligence-Platform_CPIP_)
+[Portfolio](https://shorya-mittal-portfolio.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/shorya-mittal-8bb743266/)
 
-If one film earns twice its budget and another breaks even, did the portfolio return 50%? Only if the budgets were equal. I maintain CPIP to help people test questions like this using streaming data.
+## Selected work
 
-**[Open CinePulse](https://cpip-cinepulse.xforetraders.chatgpt.site/)** · **[Try the two-title example](https://cpip-cinepulse.xforetraders.chatgpt.site/#returns)** · [View the source](https://github.com/shoryamittal/Content-Portfolio-Intelligence-Platform_CPIP_)
+| Project | What you can inspect |
+| --- | --- |
+| [ChangeLoop](https://github.com/shoryamittal/Changeloop-water-intelligence-) | Water-aware textile batch scheduling, resource/cost trade-offs and firm-deadline constraints. [Five-batch reviewer demo](https://shorya-mittal-portfolio.onrender.com/changeloop/) — 480 modelled candidates; 720 L modelled savings in the on-time reference scenario. No plant-measured savings claimed. |
+| [GroundCheck Lab](https://github.com/shoryamittal/portfolio/tree/review/fellowship-profile-2027/groundcheck) | AI-assisted prototype for evidence verification: 1,080 synthetic cases, disjoint train/calibration/test splits, trained TF-IDF classifier, confidence abstention and reference policy. [Reproducible report](https://shorya-mittal-portfolio.onrender.com/groundcheck/). |
+| [Relay](https://github.com/shoryamittal/portfolio/tree/main/relay) | React Native offline AI review workflow with SQLite and retry-safe submissions. [Six-case practice demo](https://shorya-mittal-portfolio.onrender.com/relay/); local 400-request fixture records 100 unique reviews. |
+| [CinePulse / CPIP](https://github.com/shoryamittal/Content-Portfolio-Intelligence-Platform_CPIP_) | Reproducible Python/SQL analytics, simulated media economics and browser-local exploration. [Portfolio dashboard](https://shorya-mittal-portfolio.onrender.com/cinepulse/). |
+| [SENTINEL AI](https://github.com/shoryamittal/SENTINEL-AI--Station-Emergency-Network-for-Transit-Intelligence-Notification-and-Early-warning-Log) | Team X Factor prototype for transit crowd monitoring; camera pipeline and validation contributions. Historical replay and offline continuity tests; not certified for railway operation. |
+| [Mentor Council](https://github.com/shoryamittal/Mentor) | Source-linked learning workspace with 24 editorial perspectives, a shared model, local guide routing and explicit fallback states. |
+ 
+## Tools and interests
 
-[![CinePulse dashboard with simulated streaming data](https://raw.githubusercontent.com/shoryamittal/Content-Portfolio-Intelligence-Platform_CPIP_/main/docs/overview.jpg)](https://cpip-cinepulse.xforetraders.chatgpt.site/)
+Python · TypeScript · React Native · FastAPI · SQL · SQLite / PostgreSQL · PyTorch · OpenCV · scikit-learn · Power BI · Git
 
-Compare 50 titles with simulated figures or analyse your own CSV in the browser. The [Python tool](https://github.com/shoryamittal/Content-Portfolio-Intelligence-Platform_CPIP_#analyse-your-own-csv) includes a separate 50,000-row practice dataset.
+Interested in AI evaluation, edge computing, resilient applications, industrial sustainability and building useful technical products. I welcome questions about the methodology, implementation and limits of these projects.
 
-## Other projects
-
-- [Crowd Flow](https://github.com/shoryamittal/Crowd-Flow-Management-Predictive-Systems) explores how to predict crowd movement.
-- [SENTINEL](https://github.com/shoryamittal/SENTINEL-AI--Station-Emergency-Network-for-Transit-Intelligence-Notification-and-Early-warning-Log) focuses on early warnings for transit emergencies.
-
-If you try CPIP, I’d love to hear what you used it for and where you got stuck. [Share an example](https://github.com/shoryamittal/Content-Portfolio-Intelligence-Platform_CPIP_/issues/new?template=field-report.md).
+> Reviewer note: the portfolio includes synthetic and AI-assisted practice artefacts. Their measured results describe controlled software tests, not field deployments or external research validation.

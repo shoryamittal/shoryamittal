@@ -11,7 +11,7 @@ Final-year Computer Science & Engineering student at MIT ADT University (Class o
 | Project | What you can inspect |
 | --- | --- |
 | [ChangeLoop](https://github.com/shoryamittal/Changeloop-water-intelligence-) | Water-aware textile batch scheduling, resource/cost trade-offs and firm-deadline constraints. [Five-batch reviewer demo](https://shorya-mittal-portfolio.onrender.com/changeloop/) — 480 modelled candidates; 720 L modelled savings in the on-time reference scenario. No plant-measured savings claimed. |
-| [GroundCheck Lab](https://github.com/shoryamittal/portfolio/tree/review/fellowship-profile-2027/groundcheck) | AI-assisted prototype for evidence verification: 1,080 synthetic cases, disjoint train/calibration/test splits, trained TF-IDF classifier, confidence abstention and reference policy. [Reproducible report](https://shorya-mittal-portfolio.onrender.com/groundcheck/). |
+| [GroundCheck Lab](https://github.com/shoryamittal/portfolio/tree/main/groundcheck) | AI-assisted prototype for evidence verification: 1,080 synthetic cases, disjoint train/calibration/test splits, trained TF-IDF classifier, confidence abstention and reference policy. [Reproducible report](https://shorya-mittal-portfolio.onrender.com/groundcheck/). |
 | [Relay](https://github.com/shoryamittal/portfolio/tree/main/relay) | React Native offline AI review workflow with SQLite and retry-safe submissions. [Six-case practice demo](https://shorya-mittal-portfolio.onrender.com/relay/); local 400-request fixture records 100 unique reviews. |
 | [CinePulse / CPIP](https://github.com/shoryamittal/Content-Portfolio-Intelligence-Platform_CPIP_) | Reproducible Python/SQL analytics, simulated media economics and browser-local exploration. [Portfolio dashboard](https://shorya-mittal-portfolio.onrender.com/cinepulse/). |
 | [SENTINEL AI](https://github.com/shoryamittal/SENTINEL-AI--Station-Emergency-Network-for-Transit-Intelligence-Notification-and-Early-warning-Log) | Team X Factor prototype for transit crowd monitoring; camera pipeline and validation contributions. Historical replay and offline continuity tests; not certified for railway operation. |
@@ -37,7 +37,7 @@ Final-year Computer Science & Engineering student at MIT ADT University (Class o
 | Product/state systems | IndexedDB, deterministic export and rules, virtual-credit state transition testing (PitchViva, AEGIS, PRISM). |
 | Verification | Synthetic fixtures, error-path and regression tests, CI, browser smoke and testable artifacts. |
 
-[Explore the full technical map](https://shorya-mittal-portfolio.onrender.com/#technical) when the portfolio update is published.
+[Explore the full technical map](https://shorya-mittal-portfolio.onrender.com/#technical).
 
 ## Tools and interests
 
